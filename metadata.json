@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire Gaming Guide",
+  "description": "A modern, highly interactive Free Fire game guide featuring tailored sensitivity recommendations, professional mechanics, best HUD layouts, and top tier character builds with an immersive cyberpunk neon design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
